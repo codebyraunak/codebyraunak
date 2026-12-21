@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Raunak%20Kumar&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=1st%20year%20CSE%20Student%20at%20NIE%20Mysore%20%7CGSA2026&descSize=18&descAlignY=55&textBg=false"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Raunak%20Kumar&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=2nd%20year%20CSE%20Student%20at%20NIE%20Mysore%20%7CGSA2026&descSize=18&descAlignY=55&textBg=false"/>
 
 
 
